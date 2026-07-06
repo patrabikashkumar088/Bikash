@@ -1,0 +1,6 @@
+{
+  "name": "Video Editor",
+  "description": "A timeline-based video editing application to trim clips, arrange them, and apply seamless transitions with real-time video playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
